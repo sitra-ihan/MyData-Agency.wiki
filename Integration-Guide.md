@@ -12,7 +12,7 @@ Currently, the consent agency allows integration with 3 different services.
 
 ## Webhooks
 
-[Enterprise agents](https://gitlab.shared.pub.tds.tieto.com/SovrinSandbox/project-hus/-/wikis/07-Installation/02-Enterprise-Agent-Install-guide) can be provisioned with certain webhooks. These webhooks are triggered based on certain actions. These config variables can be found in [config.js](https://gitlab.shared.pub.tds.tieto.com/SovrinSandbox/project-hus/blob/master/solo-enterprise-agent-poc/config.js) of enterprise agents. These webhook variables can be configured in the environment when the enterprise agent is deployed allowing any external system integration. Based on these webhooks other systems can perform necessary operations.
+[Enterprise agents](https://github.com/sitra-ihan/MyData-Agency/wiki/Enterprise-Agent-Install-guide) can be provisioned with certain webhooks. These webhooks are triggered based on certain actions. These config variables can be found in [config.js](https://github.com/sitra-ihan/MyData-Agency/tree/master/solo-enterprise-agent-poc/config.js) of enterprise agents. These webhook variables can be configured in the environment when the enterprise agent is deployed allowing any external system integration. Based on these webhooks other systems can perform necessary operations.
 
 | Config Variable | Description | Trigger 
 | ------ | ------ | ------ |
@@ -24,7 +24,7 @@ Currently, the consent agency allows integration with 3 different services.
 
 ## Integration flow with Suunto & Polar Services
 
-1. Provision agent and [set up](https://gitlab.shared.pub.tds.tieto.com/SovrinSandbox/project-hus/-/wikis/07-Installation/02-Enterprise-Agent-Install-guide) the enterprise agent [webhook URLs](https://gitlab.shared.pub.tds.tieto.com/SovrinSandbox/project-hus/blob/master/solo-enterprise-agent-poc/config.js).
+1. Provision agent and [set up](https://github.com/sitra-ihan/MyData-Agency/wiki/Enterprise-Agent-Install-guide) the enterprise agent [webhook URLs](https://github.com/sitra-ihan/MyData-Agency/tree/master/solo-enterprise-agent-poc/config.js).
 2. When registering a Polar or Suunto service Data Consent Agency redirects the user to our front-end consent service with `token` & `cred_def_id` in query parameters.
     - `token` is an expiring (10min) access token for creating a "service".
     - `cred_def_id` is an id for the user to be identified in the Data Consent Agency.
@@ -53,4 +53,4 @@ Steps:
 
 
 ## HAG Authentication
-A HAG-HUS service is required to issue delegated credentials [link to service](https://gitlab.shared.pub.tds.tieto.com/SovrinSandbox/hus-hag-auth). A guardian is issued a credential of their dependent that is used to auto-fill their information when issuing consent.
+A HAG service is required to issue delegated credentials, *Contact TietoEVRY Blockchain CoE to get access to HAG Service*. A guardian is issued a credential of their dependent that is used to auto-fill their information when issuing consent.
