@@ -21,7 +21,7 @@ MyData Agency is comprised of two separate projects. A **frontend** *node Vue.js
 Use the following commands to install dependencies and run **MyData Agency backend**:
 
 ```
-cd PATH_TO_CLONED_PROJECT_HUS_REPO/multi-agent-poc
+cd PATH_TO_CLONED_PROJECT_REPO/multi-agent-poc
 npm install
 rm -r $HOME/.indy_client    #to remove any old locally stored wallets
 sh init-multiagent-service.sh
