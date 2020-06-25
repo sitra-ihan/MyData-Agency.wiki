@@ -1,19 +1,19 @@
 # Table of contents
 1. [Home](https://gitlab.shared.pub.tds.tieto.com/SovrinSandbox/project-hus/wikis/Home)
-2. [Architecture](02-Architecture)
-3. [P2P Verifiable credentials model](03-P2P-agent-communication-protocol-(DIDComm))
-4. [Functionality overview](04-Functionality-overview)
-5. [Security](05-Security)
+2. [Architecture](Architecture)
+3. [P2P Verifiable credentials model](P2P-agent-communication-protocol-(DIDComm))
+4. [Functionality overview](Functionality-overview)
+5. [Security](Security)
 6. Functionalities
-   1. [Register/Login](6.1-Register-&-Login)
-   2. [Create connection with an organisation](6.2-Create-Connection)
-   3. [Register services](6.3-Register-services)
-   4. [Issue consent](6.4-Issue-consent)
+   1. [Register/Login](Register-&-Login)
+   2. [Create connection with an organisation](Create-Connection)
+   3. [Register services](Register-services)
+   4. [Issue consent](Issue-consent)
 7. Installation
-   1. [MyData Agency Install guide](7.1-MyData-Agency-Install-guide)
-   1. [Enterprise Agent Install guide](7.2-Enterprise-Agent-Install-guide)
-   1. [Identity Network Setup](7.3-Identity-Network-Setup)
-   1. [Integration Guide](7.4-Integration-Guide)
+   1. [MyData Agency Install guide](MyData-Agency-Install-guide)
+   1. [Enterprise Agent Install guide](Enterprise-Agent-Install-guide)
+   1. [Identity Network Setup](Identity-Network-Setup)
+   1. [Integration Guide](Integration-Guide)
 
 
 # IHAN - Fair Data Economy
