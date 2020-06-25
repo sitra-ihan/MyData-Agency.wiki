@@ -5,7 +5,7 @@
 4. [Functionality overview](04-Functionality-overview)
 5. [Security](05-Security)
 6. Functionalities
-   1. [Register/Login](06-Functionalities/01-Register-&-Login)
+   1. [Register/Login](6.1-Register-&-Login)
    2. [Create connection with an organisation](06-Functionalities/02-Create-Connection)
    3. [Register services](06-Functionalities/03-Register-services)
    4. [Issue consent](06-Functionalities/04-Issue-consent)
