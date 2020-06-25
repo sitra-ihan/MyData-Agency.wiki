@@ -6,9 +6,9 @@
 5. [Security](05-Security)
 6. Functionalities
    1. [Register/Login](6.1-Register-&-Login)
-   2. [Create connection with an organisation](06-Functionalities/02-Create-Connection)
-   3. [Register services](06-Functionalities/03-Register-services)
-   4. [Issue consent](06-Functionalities/04-Issue-consent)
+   2. [Create connection with an organisation](6.2-Create-Connection)
+   3. [Register services](6.3-Register-services)
+   4. [Issue consent](6.4-Issue-consent)
 7. Installation
    1. [MyData Agency Install guide](07-Installation/01-MyData-Agency-Install-guide)
    1. [Enterprise Agent Install guide](07-Installation/02-Enterprise-Agent-Install-guide)
