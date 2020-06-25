@@ -10,10 +10,10 @@
    3. [Register services](6.3-Register-services)
    4. [Issue consent](6.4-Issue-consent)
 7. Installation
-   1. [MyData Agency Install guide](07-Installation/01-MyData-Agency-Install-guide)
-   1. [Enterprise Agent Install guide](07-Installation/02-Enterprise-Agent-Install-guide)
-   1. [Identity Network Setup](07-Installation/03-Identity-Network-Setup)
-   1. [Integration Guide](07-Installation/04-Integration-Guide)
+   1. [MyData Agency Install guide](7.1-MyData-Agency-Install-guide)
+   1. [Enterprise Agent Install guide](7.2-Enterprise-Agent-Install-guide)
+   1. [Identity Network Setup](7.3-Identity-Network-Setup)
+   1. [Integration Guide](7.4-Integration-Guide)
 
 
 # IHAN - Fair Data Economy
