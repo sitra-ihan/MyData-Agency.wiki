@@ -1,6 +1,6 @@
 # Enterprise Agent Local Installation Guide
 
-Enterprise Agent is a node express server application. In order to install and run the Enterprise Agent locally, there are some pre-requisites. Make sure that a [local identity network](https://gitlab.shared.pub.tds.tieto.com/SovrinSandbox/project-hus/-/wikis/07-Installation/03-Identity-Network-Setup) is up and running.
+Enterprise Agent is a node express server application. In order to install and run the Enterprise Agent locally, there are some pre-requisites. Make sure that a [local identity network](https://github.com/sitra-ihan/MyData-Agency/wiki/Identity-Network-Setup) is up and running.
 
 ## Pre-requisites
 
