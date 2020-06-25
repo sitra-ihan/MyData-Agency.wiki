@@ -1,6 +1,6 @@
 # MyData Agency Local Installation Guide
 
-MyData Agency is comprised of two separate projects. A **frontend** *node Vue.js application* that functions as user-interface and a *node-express* based **back-end** that operates as a server to manage requests from the front-end. In order to install the MyData agency locally, there are some pre-requisites. Make sure a [local identity network](https://gitlab.shared.pub.tds.tieto.com/SovrinSandbox/project-hus/-/wikis/07-Installation/03-Identity-Network-Setup) is up and running.
+MyData Agency is comprised of two separate projects. A **frontend** *node Vue.js application* that functions as user-interface and a *node-express* based **back-end** that operates as a server to manage requests from the front-end. In order to install the MyData agency locally, there are some pre-requisites. Make sure a [local identity network](https://github.com/sitra-ihan/MyData-Agency/wiki/Identity-Network-Setup) is up and running.
 
 ## Pre-requisites
 
