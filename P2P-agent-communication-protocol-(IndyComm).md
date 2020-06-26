@@ -1,4 +1,13 @@
-The capability of securely exchanging verifiable data and signing two-way agreements (e.g. consents), is made possible by using a secure peer-to-peer (P2P) method of creating and verifying a connection between two previously unknown software systems. This method is called [DID-based Communication (DIDComm)](https://github.com/hyperledger/aries-rfcs/tree/master/concepts/0005-didcomm). In order to implement DIDComm, one needs to implement [Agents](https://github.com/hyperledger/aries-rfcs/tree/master/concepts/0004-agents) that possibly support one or more [DID-methods](https://w3c-ccg.github.io/did-method-registry/) and thus are connected to an identity infrastructure.
+All of indy Hyperledger Indy Project Enhancements (HIPEs) were moved to Hyperledger Aries with new updates. Old indy hypes about agent communication protocols can be found here: https://hyperledger-indy.readthedocs.io/projects/hipe/en/latest/text/index.html
+
+For indy communication refer:
+- [Agent Messaging Structure](https://hyperledger-indy.readthedocs.io/projects/hipe/en/latest/text/0017-agent-message-structure/README.html)
+
+- [Cross Domain Messaging](https://hyperledger-indy.readthedocs.io/projects/hipe/en/latest/text/0022-cross-domain-messaging/README.html)
+
+- [DIDDoc Conventions](https://hyperledger-indy.readthedocs.io/projects/hipe/en/latest/text/0023-diddoc-conventions/README.html)
+
+Hyperledger Aries formulated the Indy HIPEs and enhance them but overall follow the same core logic so can be referred to understand agent communication. The capability of securely exchanging verifiable data and signing two-way agreements (e.g. consents), is made possible by using a secure peer-to-peer (P2P) method of creating and verifying a connection between two previously unknown software systems. This method is called [DID-based Communication (DIDComm)](https://github.com/hyperledger/aries-rfcs/tree/master/concepts/0005-didcomm). In order to implement DIDComm, one needs to implement [Agents](https://github.com/hyperledger/aries-rfcs/tree/master/concepts/0004-agents) that possibly support one or more [DID-methods](https://w3c-ccg.github.io/did-method-registry/) and thus are connected to an identity infrastructure.
 
 ## How the DIDComm works?
 A typical DIDComm interaction works like this (transcript taken from the [Aries DIDComm documentation](https://github.com/hyperledger/aries-rfcs/tree/master/concepts/0005-didcomm)):
