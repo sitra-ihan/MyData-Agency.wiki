@@ -1,6 +1,6 @@
 * [Home](https://github.com/sitra-ihan/MyData-Agency/wiki)
 * [Architecture](https://github.com/sitra-ihan/MyData-Agency/wiki/Architecture)
-* [P2P Verifiable credentials model](https://github.com/sitra-ihan/MyData-Agency/wiki/P2P-agent-communication-protocol-(DIDComm))
+* [P2P Verifiable credentials model](https://github.com/sitra-ihan/MyData-Agency/wiki/P2P-agent-communication-protocol-(IndyComm))
 * [Functionality overview](https://github.com/sitra-ihan/MyData-Agency/wiki/Functionality-overview)
 * [Security](https://github.com/sitra-ihan/MyData-Agency/wiki/Security)
 * Functionalities
