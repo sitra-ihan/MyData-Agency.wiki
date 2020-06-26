@@ -3,7 +3,7 @@ MyData Agency allows organizations to provide their customers with secure commun
 
 With MyData Agency, individuals can
 1. Subscribe their data services, (e.g. sensor APIs)
-1. Connect with organizations using the DIDComm protocol
+1. Connect with organizations using the IndyComm protocol
 1. Receive Authentication credentials from an authentication service
 1. Issue a consent credential for fetching personal data from data services
 1. Revoke the previously issued credential
