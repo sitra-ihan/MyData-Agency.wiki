@@ -1,7 +1,7 @@
 # Table of contents
 1. [Home](https://gitlab.shared.pub.tds.tieto.com/SovrinSandbox/project-hus/wikis/Home)
 2. [Architecture](Architecture)
-3. [P2P Verifiable credentials model](P2P-agent-communication-protocol-(DIDComm))
+3. [P2P Verifiable credentials model](P2P-agent-communication-protocol-(IndyComm))
 4. [Functionality overview](Functionality-overview)
 5. [Security](Security)
 6. Functionalities
@@ -32,7 +32,7 @@ The MyData Agency solution is a distributed platform that gives the identity hol
 
 The solution is based on a P2P communication model that uses a distributed ledger network to secure the communication channel and verify the integrity of the shared information.
 
-The solution uses **Hyperledger Aries agents** to enable blockchain-rooted, peer-to-peer interactions. It includes a shared cryptographic wallet, as well as a communications protocol for enabling the P2P interaction between identity holders.
+The solution uses **Hyperledger Indy agents** to enable blockchain-rooted, peer-to-peer interactions. It includes a shared cryptographic wallet, as well as a communications protocol for enabling the P2P interaction between identity holders.
 
 The MyData Agency solution includes two types of agents: **a multi-tenant agency** enabling multiple individual users to set up their personal agents with wallets, and **enterprise agent** that an organisation uses to facilitate interactions with the individual agency users.
 
@@ -53,7 +53,7 @@ The organization's Agent does not have a user interface, instead it employs webh
 
 # Background & additional material
 - [Free edX course on Indy, Aries & Ursa](https://www.edx.org/course/identity-in-hyperledger-aries-indy-and-ursa)
-- [Hyperledger Aries project](https://wiki.hyperledger.org/display/ARIES/Hyperledger+Aries)
-- [Aries Github](https://github.com/hyperledger/aries)
+- [Hyperledger Indy project](https://wiki.hyperledger.org/display/Indy/)
+- [Indy SDK Github](https://github.com/hyperledger/indy-sdk)
 - [Introduction to agents](https://github.com/hyperledger/aries-rfcs/blob/master/concepts/0004-agents/README.md)
-- [Aries developer guide](https://github.com/hyperledger/aries-cloudagent-python/tree/master/docs/GettingStartedAriesDev)
+- [Indy/Aries developer guide](https://github.com/hyperledger/aries-cloudagent-python/tree/master/docs/GettingStartedAriesDev)
