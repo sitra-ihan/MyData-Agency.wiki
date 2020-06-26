@@ -21,28 +21,28 @@ Services are data systems that are used by individual end-users. These are usual
 
 ### End-user domain
 This domain represents the service that the individual end-user uses to manage connections and consents with organizations. The MyData Agency is an example service that allows the individuals to (a) Register Services as data sources, (b) Connect with Enterprise Agents, (c) issue consent credentials to connections and (d) proxy data from services to organizations.
-The example service is a Hyperledger Aries -based agent, that connects with other agents using the DIDComm-protocol. 
+The example service is a Hyperledger Indy-based agent, that connects with other agents using the IndyComm-protocol. 
 
 **Integrations to end-user domain via:**
-- [DIDComm protocol -capable agent](https://github.com/hyperledger/aries-rfcs/tree/master/concepts/0005-didcomm)
+- [IndyComm protocol -capable agent](https://hyperledger-indy.readthedocs.io/projects/hipe/en/latest/text/0022-cross-domain-messaging/README.html)
 
 
 ### Enterprise domain
 This domain represents the enterprise IT-environment, including the enterprise services that wish to integrate with the agent-service and utilize the consent, data, etc. Within the enterprise domain are (a) the enterprise agent that handles connections with other agents; (b) the business logic that manages data fetching, event triggers and operations that the enterprise system performs through the agent towards the end-user; (c) consent database that stores the consents and uses it to maintain the status of the end-user consents; (d) the databases/data-services and users of the data that is retrieved from the end-user services.
 
 **Integrations to enterprise domain via:**
-- [DIDComm protocol -capable agent](https://github.com/hyperledger/aries-rfcs/tree/master/concepts/0005-didcomm) (end-user connections)
+- [IndyComm protocol -capable agent](https://hyperledger-indy.readthedocs.io/projects/hipe/en/latest/text/0022-cross-domain-messaging/README.html) (end-user connections)
 - API-integration between agent API & business logic (enterprise-side outbound events)
 - callback integration between agent webhooks & business logic (enterprise-side inbound events)
 
 
 ### Authentication domain
-This domain represents an authentication system that is capable of authenticating the end-user and issuing strong authentication credentials. In principle this can be any authentication service that has a DIDComm capable issuer service.
+This domain represents an authentication system that is capable of authenticating the end-user and issuing strong authentication credentials. In principle this can be any authentication service that has a IndyComm capable issuer service.
 
 In the current version, the authentication component is directly integrated with the enterprise IT providers authentication service, and uses the enterprise agent to issue the authentication credential.
 
 **Integrations to authentication domain via:**
-- [DIDComm protocol -capable issuer (agent)](https://github.com/hyperledger/aries-rfcs/tree/master/concepts/0005-didcomm)
+- [IndyComm protocol -capable issuer (agent)](https://hyperledger-indy.readthedocs.io/projects/hipe/en/latest/text/0022-cross-domain-messaging/README.html)
 - Custom integration into end-user agent
 
 ### Identity infrastructure domain
