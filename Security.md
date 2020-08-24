@@ -4,7 +4,7 @@
 There are two main actors in this system **'Agency Node'** which handles all the user's agents and their respective wallets and **'Enterprise Agent Node'** which is a standalone agent representing an organization. These two actors handle their own internal security and also communicate with each other using a secure encrypted protocol.
 
 <div align="center">
-<img src="uploads/98cfa8c29c6d94857c17fb405c942c91/SimpleFlow__1_.jpg"  width="75%" height="75%">
+<img src="uploads/98cfa8c29c6d94857c17fb405c942c91/SimpleFlow__1_.jpg">
 </div>
 
 ## SSI Data Protection
@@ -83,6 +83,6 @@ The private encryption protocol used for communication between the agency node a
 
 
 ## Security Architecture
-<img src="uploads/0fe64a7d636d12e4cef19f58f1b7c4f6/SecurityArchitecture__2_.jpg"  width="75%" height="75%">
+<img src="uploads/0fe64a7d636d12e4cef19f58f1b7c4f6/SecurityArchitecture__2_.jpg">
 
 
