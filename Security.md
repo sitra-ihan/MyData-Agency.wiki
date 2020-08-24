@@ -1,10 +1,10 @@
-[Back](https://gitlab.shared.pub.tds.tieto.com/SovrinSandbox/project-hus/wikis/Home)
+[Back](https://github.com/sitra-ihan/MyData-Agency/wiki)
 
 ## Actors 
 There are two main actors in this system **'Agency Node'** which handles all the user's agents and their respective wallets and **'Enterprise Agent Node'** which is a standalone agent representing an organization. These two actors handle their own internal security and also communicate with each other using a secure encrypted protocol.
 
 <div align="center">
-![SimpleFlow__1_](uploads/98cfa8c29c6d94857c17fb405c942c91/SimpleFlow__1_.jpg)
+<img src="uploads/98cfa8c29c6d94857c17fb405c942c91/SimpleFlow__1_.jpg"  width="75%" height="75%">
 </div>
 
 ## SSI Data Protection
