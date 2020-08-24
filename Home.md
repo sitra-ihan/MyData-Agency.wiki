@@ -1,5 +1,5 @@
 # Table of contents
-1. [Home](https://gitlab.shared.pub.tds.tieto.com/SovrinSandbox/project-hus/wikis/Home)
+1. [Home](https://github.com/sitra-ihan/MyData-Agency/wiki)
 2. [Architecture](Architecture)
 3. [P2P Verifiable credentials model](P2P-agent-communication-protocol-(IndyComm))
 4. [Functionality overview](Functionality-overview)
