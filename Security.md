@@ -25,7 +25,7 @@ Actors in a self-sovereign identity ecosystem may own or control many different 
 ...and much more. Different subsets of data may be worthy of different protection efforts. The figure below represents the precedence of data from left to right.
 
 <div align="center">
-![risk-continuum](uploads/32edf32fcfc04f034b72eb92b45490ef/risk-continuum.png)
+<img src="uploads/32edf32fcfc04f034b72eb92b45490ef/risk-continuum.png"  width="75%" height="75%">
 </div>
 
 ## Wallet Security
@@ -83,7 +83,6 @@ The private encryption protocol used for communication between the agency node a
 
 
 ## Security Architecture
-
-![SecurityArchitecture__2_](uploads/0fe64a7d636d12e4cef19f58f1b7c4f6/SecurityArchitecture__2_.jpg)
+<img src="uploads/0fe64a7d636d12e4cef19f58f1b7c4f6/SecurityArchitecture__2_.jpg"  width="75%" height="75%">
 
 
